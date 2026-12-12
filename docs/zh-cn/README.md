@@ -18,7 +18,7 @@ lastUpdated: 2026-09-28
 
 ### [GitHub Copilot CLI 入门][first-steps-cli]
 
-在终端中构建同一个 Space Quiz，审查差异，在工作树中并行运行会话，先规划再编辑，并在不离开 shell 的情况下创建、合并和委派拉取请求。
+在终端中构建同一个 Space Quiz，在 Git 写入任何内容前构建并审查差异，并排运行会话，先规划再编辑，然后无需离开 shell 即可创建和合并拉取请求。
 
 ### [Visual Studio Code 入门][first-steps-vscode]
 
@@ -40,4 +40,4 @@ lastUpdated: 2026-09-28
 [first-steps-app]: first-steps/copilot-app/
 [first-steps-cli]: first-steps/copilot-cli/
 [first-steps-vscode]: first-steps/vscode/
-[real-world-development]: ../real-world-development/
+[real-world-development]: real-world-development/

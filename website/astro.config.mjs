@@ -55,7 +55,9 @@ export default defineConfig({
           label: 'Home',
           link: '/',
           translations: {
+            'pt-BR': 'Início',
             'ko-KR': '홈',
+            'zh-CN': '首页',
           },
         },
         {
@@ -76,8 +78,8 @@ export default defineConfig({
                 'es-ES': 'Descripción general',
                 'ja-JP': '概要',
                 'ko-KR': '개요',
-                'pt-BR': 'Visão geral',
                 'zh-CN': '概述',
+                'pt-BR': 'Visão geral',
               },
             },
             {
@@ -536,105 +538,150 @@ export default defineConfig({
           label: 'Real-world development',
           collapsed: true,
           translations: {
+            'ja-JP': '実践的な開発',
+            'pt-BR': 'Desenvolvimento em cenários reais',
             'ko-KR': '실제 개발',
+            'zh-CN': '真实场景开发',
           },
           items: [
             {
               label: 'Overview',
               link: '/real-world-development/',
               translations: {
+                'ja-JP': '概要',
+                'pt-BR': 'Visão geral',
                 'ko-KR': '개요',
+                'zh-CN': '概述',
               },
             },
             {
               label: 'GitHub Copilot CLI',
               collapsed: true,
               translations: {
+                'ja-JP': 'GitHub Copilot CLI',
+                'pt-BR': 'GitHub Copilot CLI',
                 'ko-KR': 'GitHub Copilot CLI',
+                'zh-CN': 'GitHub Copilot CLI',
               },
               items: [
                 {
                   label: 'Overview',
                   link: '/real-world-development/cli/',
                   translations: {
+                    'ja-JP': '概要',
+                    'pt-BR': 'Visão geral',
                     'ko-KR': '개요',
+                    'zh-CN': '概述',
                   },
                 },
                 {
                   label: '0. Prerequisites',
                   link: '/real-world-development/cli/0-prerequisites/',
                   translations: {
+                    'ja-JP': '0. 前提条件',
+                    'pt-BR': '0. Pré-requisitos',
                     'ko-KR': '0. 사전 준비',
+                    'zh-CN': '0. 先决条件',
                   },
                 },
                 {
                   label: '1. Installing Copilot CLI',
                   link: '/real-world-development/cli/1-install-copilot-cli/',
                   translations: {
+                    'ja-JP': '1. GitHub Copilot CLI をインストールする',
+                    'pt-BR': '1. Instalar o Copilot CLI',
                     'ko-KR': '1. GitHub Copilot CLI 설치하기',
+                    'zh-CN': '1. 安装 Copilot CLI',
                   },
                 },
                 {
                   label: '2. Add star ratings',
                   link: '/real-world-development/cli/2-add-star-rating/',
                   translations: {
+                    'ja-JP': '2. 星評価を追加する',
+                    'pt-BR': '2. Adicionar avaliações por estrelas',
                     'ko-KR': '2. 빠른 성과로 별점 추가하기',
+                    'zh-CN': '2. 添加星级评分',
                   },
                 },
                 {
                   label: '3. Agent modes: Plan and Autopilot',
                   link: '/real-world-development/cli/3-agent-modes/',
                   translations: {
+                    'ja-JP': '3. エージェント モード: Plan と Autopilot',
+                    'pt-BR': '3. Modos de agente: Plan e Autopilot',
                     'ko-KR': '3. 에이전트 모드: Plan 및 Autopilot',
+                    'zh-CN': '3. 智能体模式：Plan 和 Autopilot',
                   },
                 },
                 {
                   label: '4. Guiding Copilot with custom instructions',
                   link: '/real-world-development/cli/4-custom-instructions/',
                   translations: {
+                    'ja-JP': '4. カスタム instruction で Copilot をガイドする',
+                    'pt-BR': '4. Orientar o Copilot com instruções personalizadas',
                     'ko-KR': '4. 사용자 지정 지침으로 Copilot 안내하기',
+                    'zh-CN': '4. 使用自定义指令指导 Copilot',
                   },
                 },
                 {
                   label: '5. Customize and use a quality-checks skill',
                   link: '/real-world-development/cli/5-agent-skills/',
                   translations: {
+                    'ja-JP': '5. quality-checks スキルをカスタマイズして使う',
+                    'pt-BR': '5. Personalizar e usar uma skill de verificações de qualidade',
                     'ko-KR': '5. quality-checks 스킬 사용자 지정 및 사용하기',
+                    'zh-CN': '5. 自定义并使用 quality-checks 技能',
                   },
                 },
                 {
                   label: '6. Validate functionality with Playwright MCP',
                   link: '/real-world-development/cli/6-mcp-playwright/',
                   translations: {
+                    'ja-JP': '6. Playwright MCP で機能を検証する',
+                    'pt-BR': '6. Validar com o MCP do Playwright',
                     'ko-KR': '6. Playwright MCP로 기능 검증하기',
+                    'zh-CN': '6. 使用 Playwright MCP 验证功能',
                   },
                 },
                 {
                   label: '7. Create and use a QA agent',
                   link: '/real-world-development/cli/7-qa-agent/',
                   translations: {
+                    'ja-JP': '7. QA エージェントを作成して使う',
+                    'pt-BR': '7. Criar e usar um agente de QA',
                     'ko-KR': '7. QA 에이전트 만들고 사용하기',
+                    'zh-CN': '7. 创建和使用 QA 智能体',
                   },
                 },
                 {
                   label: '8. Create and merge the feature PR',
                   link: '/real-world-development/cli/8-create-pull-request/',
                   translations: {
+                    'ja-JP': '8. 機能 PR を作成してマージする',
+                    'pt-BR': '8. Criar e integrar o PR do recurso',
                     'ko-KR': '8. 기능 PR 만들고 병합하기',
+                    'zh-CN': '8. 创建并合并功能 PR',
                   },
                 },
                 {
                   label: '9. Slash commands in Copilot CLI',
                   link: '/real-world-development/cli/9-cli-power-tools/',
                   translations: {
+                    'ja-JP': '9. Copilot CLI のスラッシュ コマンド',
+                    'pt-BR': '9. Comandos de barra no Copilot CLI',
                     'ko-KR': '9. GitHub Copilot CLI의 슬래시 명령',
+                    'zh-CN': '9. Copilot CLI 斜杠命令',
                   },
                 },
                 {
                   label: '10. Wrap-up and next steps',
                   link: '/real-world-development/cli/10-review/',
                   translations: {
+                    'ja-JP': '10. まとめと次のステップ',
+                    'pt-BR': '10. Revisão e próximos passos',
                     'ko-KR': '10. 마무리 및 다음 단계',
+                    'zh-CN': '10. 回顾与后续步骤',
                   },
                 },
                 {
@@ -701,90 +748,130 @@ export default defineConfig({
               collapsed: true,
               translations: {
                 'ko-KR': 'GitHub Copilot 앱',
+                'ja-JP': 'GitHub Copilot app',
+                'pt-BR': 'Aplicativo GitHub Copilot',
+                'zh-CN': 'GitHub Copilot app',
               },
               items: [
                 {
                   label: 'Overview',
                   link: '/real-world-development/app/',
                   translations: {
+                    'es-ES': 'Descripción general',
+                    'ja-JP': '概要',
+                    'pt-BR': 'Visão geral',
                     'ko-KR': '개요',
+                    'zh-CN': '概述',
                   },
                 },
                 {
                   label: '0. Prerequisites',
                   link: '/real-world-development/app/0-prerequisites/',
                   translations: {
+                    'ja-JP': '0. 前提条件',
+                    'pt-BR': '0. Pré-requisitos',
                     'ko-KR': '0. 사전 준비',
+                    'zh-CN': '0. 先决条件',
                   },
                 },
                 {
                   label: '1. Install the Copilot app',
                   link: '/real-world-development/app/1-install-copilot-app/',
                   translations: {
+                    'ja-JP': '1. Copilot app をインストールする',
+                    'pt-BR': '1. Instalar o aplicativo Copilot',
                     'ko-KR': '1. Copilot app 설치하기',
+                    'zh-CN': '1. 安装 Copilot app',
                   },
                 },
                 {
                   label: '2. Add star ratings',
                   link: '/real-world-development/app/2-add-star-rating/',
                   translations: {
+                    'ja-JP': '2. 星評価を追加する',
+                    'pt-BR': '2. Adicionar avaliações por estrelas',
                     'ko-KR': '2. 빠른 성과로 별점 추가하기',
+                    'zh-CN': '2. 添加星级评分：快速改进',
                   },
                 },
                 {
                   label: '3. Agent modes: Plan and Autopilot',
                   link: '/real-world-development/app/3-agent-modes/',
                   translations: {
+                    'ja-JP': '3. エージェント モード: Plan と Autopilot',
+                    'pt-BR': '3. Modos de agente: Plan e Autopilot',
                     'ko-KR': '3. 에이전트 모드: Plan 및 Autopilot',
+                    'zh-CN': '3. 智能体模式：Plan 和 Autopilot',
                   },
                 },
                 {
                   label: '4. Guiding Copilot with custom instructions',
                   link: '/real-world-development/app/4-custom-instructions/',
                   translations: {
+                    'ja-JP': '4. カスタム instruction で Copilot をガイドする',
+                    'pt-BR': '4. Orientar o Copilot com instruções personalizadas',
                     'ko-KR': '4. 사용자 지정 지침으로 Copilot 안내하기',
+                    'zh-CN': '4. 使用自定义指令指导 Copilot',
                   },
                 },
                 {
                   label: '5. Customize and use a quality-checks skill',
                   link: '/real-world-development/app/5-agent-skills/',
                   translations: {
+                    'ja-JP': '5. quality-checks スキルをカスタマイズして使う',
+                    'pt-BR': '5. Personalizar e usar uma skill de verificações de qualidade',
                     'ko-KR': '5. quality-checks 스킬 사용자 지정 및 사용하기',
+                    'zh-CN': '5. 自定义并使用 quality-checks 技能',
                   },
                 },
                 {
                   label: '6. Validate with Playwright MCP',
                   link: '/real-world-development/app/6-mcp-playwright/',
                   translations: {
+                    'ja-JP': '6. Playwright MCP で機能を検証する',
+                    'pt-BR': '6. Validar com o MCP do Playwright',
                     'ko-KR': '6. Playwright MCP로 기능 검증하기',
+                    'zh-CN': '6. 使用 Playwright MCP 验证功能',
                   },
                 },
                 {
                   label: '7. Create and use a QA agent',
                   link: '/real-world-development/app/7-qa-agent/',
                   translations: {
+                    'ja-JP': '7. QA エージェントを作成して使う',
+                    'pt-BR': '7. Criar e usar um agente de QA',
                     'ko-KR': '7. QA 에이전트 만들고 사용하기',
+                    'zh-CN': '7. 创建和使用 QA 智能体',
                   },
                 },
                 {
                   label: '8. Create and merge the feature PR',
                   link: '/real-world-development/app/8-create-pull-request/',
                   translations: {
+                    'ja-JP': '8. 機能 PR を作成してマージする',
+                    'pt-BR': '8. Criar e integrar o PR do recurso',
                     'ko-KR': '8. 기능 PR 만들고 병합하기',
+                    'zh-CN': '8. 创建并合并功能 PR',
                   },
                 },
                 {
                   label: '9. Explore and create canvases',
                   link: '/real-world-development/app/9-canvases/',
                   translations: {
+                    'ja-JP': '9. Canvas を確認して作成する',
+                    'pt-BR': '9. Explorar e criar canvases',
                     'ko-KR': '9. 캔버스 살펴보고 만들기',
+                    'zh-CN': '9. 探索并创建画布',
                   },
                 },
                 {
                   label: '10. Wrap-up and next steps',
                   link: '/real-world-development/app/10-review/',
                   translations: {
+                    'ja-JP': '10. まとめと次のステップ',
+                    'pt-BR': '10. Revisão e próximos passos',
                     'ko-KR': '10. 마무리 및 다음 단계',
+                    'zh-CN': '10. 回顾与后续步骤',
                   },
                 },
                 {
@@ -801,6 +888,8 @@ export default defineConfig({
                       label: 'Overview',
                       link: '/real-world-development/app/8-foundry-canvas/',
                       translations: {
+                        'ja-JP': '概要',
+                        'pt-BR': 'Visão geral',
                         'ko-KR': '개요',
                       },
                     },
@@ -823,7 +912,7 @@ export default defineConfig({
                         'ja-JP': '2. エージェントを構築してデプロイする',
                         'ko-KR': '2. 에이전트 빌드 및 배포',
                         'pt-BR': '2. Criar e implantar o agente',
-                        'zh-CN': '2. 构建并部署代理',
+                        'zh-CN': '2. 构建并部署智能体',
                       },
                     },
                     {
@@ -834,7 +923,7 @@ export default defineConfig({
                         'ja-JP': '3. エージェントをサイトに接続する',
                         'ko-KR': '3. 에이전트를 사이트에 연결',
                         'pt-BR': '3. Conectar o agente ao site',
-                        'zh-CN': '3. 将代理连接到网站',
+                        'zh-CN': '3. 将智能体连接到网站',
                       },
                     },
                   ],
@@ -845,56 +934,80 @@ export default defineConfig({
               label: 'GitHub Copilot cloud agent',
               collapsed: true,
               translations: {
+                'pt-BR': 'Agente de nuvem do GitHub Copilot',
+                'ja-JP': 'GitHub Copilot cloud agent',
                 'ko-KR': 'GitHub Copilot 클라우드 에이전트',
+                'zh-CN': 'GitHub Copilot 云智能体',
               },
               items: [
                 {
                   label: 'Overview',
                   link: '/real-world-development/cloud/',
                   translations: {
+                    'pt-BR': 'Visão geral',
+                    'ja-JP': '概要',
                     'ko-KR': '개요',
+                    'zh-CN': '概述',
                   },
                 },
                 {
                   label: '0. Prerequisites',
                   link: '/real-world-development/cloud/0-prerequisites/',
                   translations: {
+                    'pt-BR': '0. Pré-requisitos',
+                    'ja-JP': '0. 前提条件',
                     'ko-KR': '0. 사전 준비',
+                    'zh-CN': '0. 先决条件',
                   },
                 },
                 {
                   label: '1. Custom instructions',
                   link: '/real-world-development/cloud/1-custom-instructions/',
                   translations: {
+                    'pt-BR': '1. Instruções personalizadas',
+                    'ja-JP': '1. カスタム instruction',
                     'ko-KR': '1. 사용자 지정 지침',
+                    'zh-CN': '1. 自定义指令',
                   },
                 },
                 {
                   label: '2. Cloud agent',
                   link: '/real-world-development/cloud/2-cloud-agent/',
                   translations: {
+                    'pt-BR': '2. Agente de nuvem',
+                    'ja-JP': '2. Cloud agent',
                     'ko-KR': '2. GitHub Copilot cloud agent',
+                    'zh-CN': '2. 云智能体',
                   },
                 },
                 {
                   label: '3. Custom agents',
                   link: '/real-world-development/cloud/3-custom-agents/',
                   translations: {
+                    'pt-BR': '3. Agentes personalizados',
+                    'ja-JP': '3. カスタム エージェント',
                     'ko-KR': '3. 사용자 지정 에이전트',
+                    'zh-CN': '3. 自定义智能体',
                   },
                 },
                 {
                   label: '4. Managing agents',
                   link: '/real-world-development/cloud/4-managing-agents/',
                   translations: {
+                    'pt-BR': '4. Gerenciamento de agentes',
+                    'ja-JP': '4. エージェントの管理',
                     'ko-KR': '4. 에이전트 모니터링 및 관리',
+                    'zh-CN': '4. 管理智能体',
                   },
                 },
                 {
                   label: '5. Iterating',
                   link: '/real-world-development/cloud/5-iterating/',
                   translations: {
+                    'pt-BR': '5. Iteração',
+                    'ja-JP': '5. 反復して改善する',
                     'ko-KR': '5. Copilot 작업 반복 개선',
+                    'zh-CN': '5. 迭代改进',
                   },
                 },
               ],
@@ -903,63 +1016,90 @@ export default defineConfig({
               label: 'Visual Studio Code',
               collapsed: true,
               translations: {
+                'pt-BR': 'Visual Studio Code',
+                'ja-JP': 'Visual Studio Code',
                 'ko-KR': 'Visual Studio Code',
+                'zh-CN': 'Visual Studio Code',
               },
               items: [
                 {
                   label: 'Overview',
                   link: '/real-world-development/vscode/',
                   translations: {
+                    'pt-BR': 'Visão geral',
+                    'ja-JP': '概要',
                     'ko-KR': '개요',
+                    'zh-CN': '概述',
                   },
                 },
                 {
                   label: '0. Prerequisites',
                   link: '/real-world-development/vscode/0-prerequisites/',
                   translations: {
+                    'pt-BR': '0. Pré-requisitos',
+                    'ja-JP': '0. 前提条件',
                     'ko-KR': '0. 사전 준비',
+                    'zh-CN': '0. 先决条件',
                   },
                 },
                 {
                   label: '1. Custom instructions',
                   link: '/real-world-development/vscode/1-custom-instructions/',
                   translations: {
+                    'pt-BR': '1. Instruções personalizadas',
+                    'ja-JP': '1. カスタム instruction',
                     'ko-KR': '1. 사용자 지정 지침',
+                    'zh-CN': '1. 自定义指令',
                   },
                 },
                 {
                   label: '2. Agent mode',
                   link: '/real-world-development/vscode/2-agent-mode/',
                   translations: {
+                    'pt-BR': '2. Modo de agente',
+                    'ja-JP': '2. Agent mode',
                     'ko-KR': '2. 에이전트 모드',
+                    'zh-CN': '2. 智能体模式',
                   },
                 },
                 {
                   label: '3. Testing with Playwright MCP',
                   link: '/real-world-development/vscode/3-mcp/',
                   translations: {
+                    'pt-BR': '3. Testar com o MCP do Playwright',
+                    'ja-JP': '3. Playwright MCP でテストする',
                     'ko-KR': '3. Playwright MCP로 기능 테스트하기',
+                    'zh-CN': '3. 使用 Playwright MCP 测试',
                   },
                 },
                 {
                   label: '4. Custom agents',
                   link: '/real-world-development/vscode/4-custom-agents/',
                   translations: {
+                    'pt-BR': '4. Agentes personalizados',
+                    'ja-JP': '4. カスタム エージェント',
                     'ko-KR': '4. 사용자 지정 에이전트',
+                    'zh-CN': '4. 自定义智能体',
                   },
                 },
                 {
                   label: '5. Managing agents',
                   link: '/real-world-development/vscode/5-managing-agents/',
                   translations: {
+                    'pt-BR': '5. Gerenciar agentes',
+                    'ja-JP': '5. エージェントの管理',
                     'ko-KR': '5. 에이전트 모니터링 및 관리',
+                    'zh-CN': '5. 管理智能体',
                   },
                 },
                 {
                   label: '6. Iterating',
                   link: '/real-world-development/vscode/6-iterating/',
                   translations: {
+                    'pt-BR': '6. Iteração',
+                    'ja-JP': '6. 反復して改善する',
                     'ko-KR': '6. GitHub Copilot 작업 반복 개선',
+                    'zh-CN': '6. 迭代改进',
                   },
                 },
                 {
@@ -976,6 +1116,7 @@ export default defineConfig({
                       label: 'Overview',
                       link: '/real-world-development/vscode/7-foundry-toolkit/',
                       translations: {
+                        'pt-BR': 'Visão geral',
                         'ko-KR': '개요',
                       },
                     },
@@ -998,7 +1139,7 @@ export default defineConfig({
                         'ja-JP': 'エージェントを構築してデプロイする',
                         'ko-KR': '에이전트 빌드 및 배포',
                         'pt-BR': 'Criar e implantar um agente',
-                        'zh-CN': '构建并部署代理',
+                        'zh-CN': '构建并部署智能体',
                       },
                     },
                     {
@@ -1009,7 +1150,7 @@ export default defineConfig({
                         'ja-JP': 'エージェントをサイトに接続する',
                         'ko-KR': '사이트에 에이전트 연결',
                         'pt-BR': 'Conectar o agente ao site',
-                        'zh-CN': '将代理连接到网站',
+                        'zh-CN': '将智能体连接到网站',
                       },
                     },
                   ],
